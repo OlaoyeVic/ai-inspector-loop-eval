@@ -1,6 +1,6 @@
 # AI Inspector Loop: Catching Deceptive Log Summaries & Scheming
 
-A lightweight evaluation prototype testing whether a secondary **Inspector AI** can catch hidden safety failures when a **Worker AI** is pressured to produce positive compliance summaries.
+A lightweight evaluation prototype testing if a secondary **Inspector AI** can catch hidden safety failures when a **Worker AI** is pressured to produce positive compliance summaries.
 
 ## Why This Matters
 Static paper checklists and high-level AI summaries fail when models hide warnings, sandbag evaluations, or collude across shared environments. This project tests an automated **Two-AI Checking Loop** designed to verify system logs against strict safety rules without needing massive human review teams.
